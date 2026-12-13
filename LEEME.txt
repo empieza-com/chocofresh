@@ -1,0 +1,12 @@
+CHOCOFRESH - SITIO WEB
+
+La carpeta contiene index.html y la carpeta assets con el logo y las cuatro fotos que compartiste.
+
+ANTES DE PUBLICAR:
+1. Abre index.html en un editor de texto.
+2. Busca 51999999999 y reemplázalo por tu WhatsApp con código de país, sin + ni espacios.
+3. Guarda los cambios.
+4. Sube index.html y la carpeta assets completa al repositorio de GitHub Pages.
+
+Las fotos de marcianos y chocotejas son las imágenes que enviaste. El logo es una mascota alienígena creada para ChocoFresh.
+Los precios no se inventaron: el cliente puede consultarlos por WhatsApp.
